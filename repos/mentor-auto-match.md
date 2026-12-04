@@ -17,7 +17,7 @@ tags:
   - python
   - thesis
   - automation
-category: 科研工具
+category: 科学研究
 language: zh-CN
 featured: false
 status: active

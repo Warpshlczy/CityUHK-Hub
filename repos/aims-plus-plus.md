@@ -15,7 +15,7 @@ tags:
   - translation
   - ui-redesign
   - dark-mode
-category: 学习辅助
+category: 校园生活
 language: zh-CN
 featured: false
 status: active

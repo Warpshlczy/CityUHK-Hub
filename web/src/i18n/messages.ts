@@ -656,9 +656,9 @@ export const MESSAGES: Record<string, MessageEntry> = {
     'zh-TW': '沒有就留空',
   },
   'form.field.categoryPlaceholder': {
-    en: 'Study aid / Productivity …',
-    'zh-CN': '学习辅助 / 效率工具 …',
-    'zh-TW': '學習輔助 / 效率工具 …',
+    en: 'Learning Support / Research / Campus Life / AI Tools / Other',
+    'zh-CN': '学习辅助 / 科学研究 / 校园生活 / AI工具 / 其他',
+    'zh-TW': '學習輔助 / 科學研究 / 校園生活 / AI 工具 / 其他',
   },
   'form.field.namePlaceholder': { en: 'My Project', 'zh-CN': '我的项目', 'zh-TW': '我的專案' },
   'form.field.authorNamePlaceholder': { en: 'Your name', 'zh-CN': '你的姓名', 'zh-TW': '你的姓名' },

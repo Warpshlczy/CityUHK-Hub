@@ -16,7 +16,7 @@ tags:
   - 求职
   - 考公
   - template
-category: 学习辅助
+category: 其他
 language: zh-CN
 featured: false
 status: active

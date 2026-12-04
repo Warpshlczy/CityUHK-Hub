@@ -11,7 +11,7 @@ tags:
   - food
   - qrcode
   - canteen
-category: 生活工具
+category: 校园生活
 language: zh-CN
 featured: false
 status: active

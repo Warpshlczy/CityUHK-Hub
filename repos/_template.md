@@ -16,7 +16,7 @@
 #   summary           摘要，最长 600 字
 #   homepageUrl       项目 demo 地址，没有就留空 ''
 #   tags              最多 12 个，每个最长 16 字符（会自动转小写）
-#   category          分类，最长 80 字
+#   category          分类，只能填：学习辅助 / 科学研究 / 校园生活 / AI工具 / 其他
 #   language          仓库母语，只能填 zh-CN、zh-TW、en 之一，默认 zh-CN；选定后以它为准自动翻译另外两种语言
 #   featured          true / false，默认 false
 #
@@ -43,7 +43,7 @@
 #   summary           摘要，最長 600 字
 #   homepageUrl       專案 demo 位址，沒有就留空 ''
 #   tags              最多 12 個，每個最長 16 字元（會自動轉小寫）
-#   category          分類，最長 80 字
+#   category          分類，只能填：學習輔助 / 科學研究 / 校園生活 / AI工具 / 其他
 #   language          倉庫母語，只能填 zh-CN、zh-TW、en 之一，預設 zh-CN；選定後以它為準自動翻譯另外兩種語言
 #   featured          true / false，預設 false
 #
@@ -71,7 +71,7 @@
 #   summary           summary, at most 600 characters
 #   homepageUrl       demo URL, leave it empty as '' when there is none
 #   tags              at most 12 tags, 16 characters each (lowercased automatically)
-#   category          category, at most 80 characters
+#   category          category, one of: Learning Support / Research / Campus Life / AI Tools / Other
 #   language          the repository's native language: one of zh-CN, zh-TW, en; defaults to zh-CN.
 #                     The other two languages are auto-translated from it.
 #   featured          true / false, defaults to false
@@ -91,7 +91,7 @@ repoUrl: https://github.com/owner/repository
 homepageUrl: ''
 tags:
   - example
-category: other
+category: 其他
 language: zh-CN
 featured: false
 status: active

@@ -52,8 +52,8 @@ export function HomePage() {
   const sort = toSortKey(sortParam);
   const { unlocked } = usePlayground();
 
-  // 奶龙（NAILONG）分类整体从常规展示里抽走：分类页签、侧栏、数据条都不再出现它，
-  // 但 data.categories 里仍保留 —— 仓库数与作者数照常计入总数（需求「隐藏但计数」）
+  // 五个固定分类之外，NAILONG 是彩蛋专用分类：从分类页签、侧栏、数据条里抽走，
+  // 但 data.categories 与总数仍保留 —— 仓库数与作者数照常计入（需求「隐藏但计数」）
   const visibleCategories = useMemo(
     () => (data?.categories ?? []).filter((item) => !isPlaygroundCategory(item.name)),
     [data],
