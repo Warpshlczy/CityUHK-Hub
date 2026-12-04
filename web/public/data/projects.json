@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T14:53:15.738Z",
-  "total": 17,
+  "generatedAt": "2026-12-04T14:58:10.101Z",
+  "total": 18,
   "projects": [
     {
       "id": "yongzeyang-cscse-certification-review-cityu-ec-to-cs",
@@ -494,6 +494,56 @@
       }
     },
     {
+      "id": "wzhnbsixsixsix-cityu-dongguan-beamer-template",
+      "name": "CityU-Dongguan-Beamer-Template",
+      "author": "wzhnbsixsixsix",
+      "authorName": "Zenghuan Wang",
+      "major": "Artificial Intelligence",
+      "enrollmentYear": 2026,
+      "authorAvatar": "",
+      "repo": "wzhnbsixsixsix/CityU-Dongguan-Beamer-Template",
+      "about": "",
+      "description": "香港城市大学东莞校区PPT模板，带logo和主题",
+      "tags": [
+        "go"
+      ],
+      "category": "学习辅助",
+      "githubUrl": "https://github.com/wzhnbsixsixsix/CityU-Dongguan-Beamer-Template",
+      "demoUrl": null,
+      "hasRelease": false,
+      "stars": 0,
+      "starsGained7d": null,
+      "forks": 0,
+      "language": "",
+      "license": "",
+      "createdAt": "2026-12-04",
+      "updatedAt": "2026-12-04",
+      "addedAt": "2026-12-04",
+      "i18n": {
+        "en": {
+          "name": "CityU-Dongguan-Beamer-Template",
+          "description": "香港城市大学东莞校区PPT模板，带logo和主题",
+          "about": "",
+          "major": "Artificial Intelligence",
+          "category": "Learning Support"
+        },
+        "zh-CN": {
+          "name": "CityU-Dongguan-Beamer-Template",
+          "description": "香港城市大学东莞校区PPT模板，带logo和主题",
+          "about": "",
+          "major": "Artificial Intelligence",
+          "category": "学习辅助"
+        },
+        "zh-TW": {
+          "name": "CityU-Dongguan-Beamer-Template",
+          "description": "香港城市大学东莞校区PPT模板，带logo和主题",
+          "about": "",
+          "major": "Artificial Intelligence",
+          "category": "學習輔助"
+        }
+      }
+    },
+    {
       "id": "jikoschnee-delta-harmonica-macro",
       "name": "三角洲口琴演奏家（Harmonica Deck）",
       "author": "JikoSchnee",
@@ -979,6 +1029,10 @@
       "count": 2
     },
     {
+      "name": "go",
+      "count": 2
+    },
+    {
       "name": "review",
       "count": 2
     },
@@ -1112,10 +1166,6 @@
     },
     {
       "name": "github-pages",
-      "count": 1
-    },
-    {
-      "name": "go",
       "count": 1
     },
     {
@@ -1337,6 +1387,10 @@
       "count": 1
     },
     {
+      "name": "wzhnbsixsixsix",
+      "count": 1
+    },
+    {
       "name": "zhang-yutong123",
       "count": 1
     }
@@ -1344,7 +1398,7 @@
   "categories": [
     {
       "name": "学习辅助",
-      "count": 9
+      "count": 10
     },
     {
       "name": "科学研究",
