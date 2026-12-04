@@ -1,28 +1,30 @@
 import type { Project } from '../types';
 
 /**
- * 彩蛋仓库：这些 id 的仓库在首页、搜索与分类页签里隐藏，只在 /playground 展示。
- * 按 id 标记而不是 category，保证常规目录里只剩五个固定分类。
+ * 彩蛋分类：打上这个 category 的仓库在首页与分类页签里隐藏，
+ * 只在 /playground（连点黑猫 3 次解锁）里展示。
  *
- * ponytail: 新增彩蛋仓库时把 id 加进这里，不需要改校验 schema。
+ * ponytail: category 是自由字符串（repos-parser/src/lib/frontmatter.js），
+ * 这里改常量即可换标签，无需动校验 schema。
  */
-export const PLAYGROUND_PROJECT_IDS = new Set([
-  'jikoschnee-delta-harmonica-macro',
-  'pai233-naiwauhk',
-]);
+export const PLAYGROUND_CATEGORY = 'NAILONG';
 
 /** 首页连点黑猫多少次解锁彩蛋入口 */
 export const UNLOCK_CLICKS = 3;
 
-export function isPlaygroundProject(project: Pick<Project, 'id'>): boolean {
-  return PLAYGROUND_PROJECT_IDS.has(project.id);
+export function isPlaygroundCategory(name: string): boolean {
+  return name === PLAYGROUND_CATEGORY;
+}
+
+export function isPlaygroundProject(project: Pick<Project, 'category'>): boolean {
+  return isPlaygroundCategory(project.category);
 }
 
 /**
  * 只用于「展示层」过滤。数据源 projects.json 里仍保留这些条目，
  * 所以 total / authors / categories 计数不受影响（需求：隐藏但计入总数）。
  */
-export function filterOutPlayground<T extends Pick<Project, 'id'>>(
+export function filterOutPlayground<T extends Pick<Project, 'category'>>(
   projects: T[],
 ): T[] {
   return projects.filter((project) => !isPlaygroundProject(project));

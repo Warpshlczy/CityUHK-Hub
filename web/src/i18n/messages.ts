@@ -776,9 +776,9 @@ export const MESSAGES: Record<string, MessageEntry> = {
     'zh-TW': '還沒有奶龍',
   },
   'playground.empty.description': {
-    en: 'Add the repo id to `PLAYGROUND_PROJECT_IDS` in `web/src/constants/playground.ts` and it will move here, hidden from the Hub.',
-    'zh-CN': '把仓库 id 加进 `web/src/constants/playground.ts` 的 `PLAYGROUND_PROJECT_IDS`，它就会被挪到这里，从 Hub 上消失。',
-    'zh-TW': '把倉庫 id 加進 `web/src/constants/playground.ts` 的 `PLAYGROUND_PROJECT_IDS`，它就會被挪到這裡，從 Hub 上消失。',
+    en: 'Add `category: NAILONG` to a repo file and it will move here, hidden from the Hub.',
+    'zh-CN': '在仓库文件里写上 `category: NAILONG`，它就会被挪到这里，从 Hub 上消失。',
+    'zh-TW': '在倉庫檔案裡寫上 `category: NAILONG`，它就會被挪到這裡，從 Hub 上消失。',
   },
   'playground.footer': {
     en: 'You found nailong’s secret hideout. These are the projects it loves.',

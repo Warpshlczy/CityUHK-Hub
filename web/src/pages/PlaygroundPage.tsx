@@ -11,7 +11,7 @@ import { usePlayground } from '../playground/PlaygroundContext';
 import { setRouteMeta } from '../utils/seo';
 
 /**
- * 彩蛋页 /playground：只展示 PLAYGROUND_PROJECT_IDS 里的仓库，整页换皮（见 index.css 的 .playground-scope）。
+ * 彩蛋页 /playground：只展示被打上 NAILONG 的仓库，整页换皮（见 index.css 的 .playground-scope）。
  * 解锁态只存内存，所以刷新后直达这里会被送回首页 —— 也就不会被爬虫收录一个「空壳页」。
  */
 export function PlaygroundPage() {

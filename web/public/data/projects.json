@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T14:48:48.402Z",
+  "generatedAt": "2026-12-04T14:53:15.738Z",
   "total": 17,
   "projects": [
     {
@@ -512,7 +512,7 @@
         "browser",
         "delta-force"
       ],
-      "category": "其他",
+      "category": "NAILONG",
       "githubUrl": "https://github.com/JikoSchnee/delta-harmonica-macro",
       "demoUrl": "https://jiko-official.top/delta/",
       "hasRelease": false,
@@ -530,21 +530,21 @@
           "description": "面向《三角洲行动》口琴演奏的浏览器工具：将数字简谱或 MIDI 转为鼠标宏，支持曲谱编辑、钢琴与口琴试听、曲库和谱子分享。",
           "about": "",
           "major": "Electronic of Commerce",
-          "category": "Other"
+          "category": "NAILONG"
         },
         "zh-CN": {
           "name": "三角洲口琴演奏家（Harmonica Deck）",
           "description": "面向《三角洲行动》口琴演奏的浏览器工具：将数字简谱或 MIDI 转为鼠标宏，支持曲谱编辑、钢琴与口琴试听、曲库和谱子分享。",
           "about": "",
           "major": "Electronic of Commerce",
-          "category": "其他"
+          "category": "NAILONG"
         },
         "zh-TW": {
           "name": "三角洲口琴演奏家（Harmonica Deck）",
           "description": "面向《三角洲行动》口琴演奏的浏览器工具：将数字简谱或 MIDI 转为鼠标宏，支持曲谱编辑、钢琴与口琴试听、曲库和谱子分享。",
           "about": "",
           "major": "Electronic of Commerce",
-          "category": "其他"
+          "category": "NAILONG"
         }
       }
     },
@@ -792,7 +792,7 @@
       "tags": [
         "html"
       ],
-      "category": "其他",
+      "category": "NAILONG",
       "githubUrl": "https://github.com/pai233/NaiwaUHK",
       "demoUrl": "https://xn--psszg58csy9abg2a1rx.com/",
       "hasRelease": false,
@@ -810,21 +810,21 @@
           "description": "Nailoong is really cute!",
           "about": "",
           "major": "Unknown major of CityUHK(DG)",
-          "category": "Other"
+          "category": "NAILONG"
         },
         "zh-CN": {
           "name": "NaiwaUHK",
           "description": "Nailoong is really cute!",
           "about": "",
           "major": "Unknown major of CityUHK(DG)",
-          "category": "其他"
+          "category": "NAILONG"
         },
         "zh-TW": {
           "name": "NaiwaUHK",
           "description": "Nailoong is really cute!",
           "about": "",
           "major": "Unknown major of CityUHK(DG)",
-          "category": "其他"
+          "category": "NAILONG"
         }
       }
     },
@@ -1360,7 +1360,11 @@
     },
     {
       "name": "其他",
-      "count": 3
+      "count": 1
+    },
+    {
+      "name": "NAILONG",
+      "count": 2
     }
   ],
   "categoryLabels": {
@@ -1368,6 +1372,7 @@
       "其他": "Other",
       "学习辅助": "Learning Support",
       "校园生活": "Campus Life",
+      "NAILONG": "NAILONG",
       "科学研究": "Research",
       "AI工具": "AI Tools"
     },
@@ -1375,6 +1380,7 @@
       "其他": "其他",
       "学习辅助": "学习辅助",
       "校园生活": "校园生活",
+      "NAILONG": "NAILONG",
       "科学研究": "科学研究",
       "AI工具": "AI工具"
     },
@@ -1382,6 +1388,7 @@
       "其他": "其他",
       "学习辅助": "學習輔助",
       "校园生活": "校園生活",
+      "NAILONG": "NAILONG",
       "科学研究": "科學研究",
       "AI工具": "AI 工具"
     }
