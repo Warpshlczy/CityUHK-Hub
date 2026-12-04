@@ -9,7 +9,7 @@ repoUrl: "https://github.com/zhang-yutong123/PaperBridge-PDF-Translate-Preserve-
 homepageUrl: ''
 summary: "论文译读 · PaperBridge 是基于 PDFMathTranslate 的社区 Windows 论文翻译与对照阅读工具。保留原生公式字形和结构，将正文翻译、四种应用内预览、本地 OCR 与表格处理整合到同一阅读流程；默认可用免费 Bing，也支持自备 DeepSeek、GLM API Key。提供包含运行环境的 Windows 安装包，无需安装 Python。"
 tags: [pdf, translation, windows, python, ocr, academic, paper]
-category: "科研工具"
+category: "科学研究"
 language: zh-CN
 featured: false
 status: active

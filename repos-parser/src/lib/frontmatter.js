@@ -110,7 +110,7 @@ export function parseFrontmatterDocument(content, fileName = 'document.md') {
     repoUrl: optionalHttpUrl(data.repoUrl, 'repoUrl'),
     homepageUrl: optionalHttpUrl(data.homepageUrl, 'homepageUrl') ?? '',
     tags: normalizeTags(data.tags, 'tags') ?? [],
-    category: optionalString(data.category, 'category', 80) ?? 'other',
+    category: optionalString(data.category, 'category', 80) ?? '其他',
     // 仓库母语；默认简中，老文档不写也能照常构建
     language: optionalEnum(data.language, LANGUAGES, 'language') ?? 'zh-CN',
     featured: requireBoolean(data.featured, 'featured') ?? false,

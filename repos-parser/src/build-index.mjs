@@ -2,7 +2,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { marked } from 'marked';
-import { aggregateProjects } from './lib/aggregate.js';
+import { aggregateProjects, CATEGORY_LABELS } from './lib/aggregate.js';
 import { createGithubClient, parseRepoUrl } from './lib/github.js';
 import { analyzeReadme, extractIntroduction, fillProjectContent, guessTagsFromReadme } from './lib/markdown.js';
 import { slugify } from './lib/slug.js';
@@ -176,14 +176,16 @@ async function buildI18n(translator, project, sourceLang) {
 
 /**
  * 分类显示名映射：key 用原始分类名（canonical），空分类不进表。
- * 分类名统一以简中撰写（md 里就是中文），源语言固定 zh-CN，与单个仓库的 language 无关。
+ * 五个固定分类直接取常量表；未知分类才回退翻译接口。
  */
 async function buildCategoryLabels(translator, projects) {
   const names = [...new Set(projects.map((project) => project.category).filter((name) => name && name.trim()))];
   const labels = {};
   for (const lang of I18N_LANGS) {
     labels[lang] = {};
-    for (const name of names) labels[lang][name] = await translator.translate(name, lang, 'zh-CN');
+    for (const name of names) {
+      labels[lang][name] = CATEGORY_LABELS[name]?.[lang] ?? (await translator.translate(name, lang, 'zh-CN'));
+    }
   }
   return labels;
 }

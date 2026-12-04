@@ -656,9 +656,9 @@ export const MESSAGES: Record<string, MessageEntry> = {
     'zh-TW': '沒有就留空',
   },
   'form.field.categoryPlaceholder': {
-    en: 'Study aid / Productivity …',
-    'zh-CN': '学习辅助 / 效率工具 …',
-    'zh-TW': '學習輔助 / 效率工具 …',
+    en: 'Learning Support / Research / Campus Life / AI Tools / Other',
+    'zh-CN': '学习辅助 / 科学研究 / 校园生活 / AI工具 / 其他',
+    'zh-TW': '學習輔助 / 科學研究 / 校園生活 / AI 工具 / 其他',
   },
   'form.field.namePlaceholder': { en: 'My Project', 'zh-CN': '我的项目', 'zh-TW': '我的專案' },
   'form.field.authorNamePlaceholder': { en: 'Your name', 'zh-CN': '你的姓名', 'zh-TW': '你的姓名' },
@@ -776,9 +776,9 @@ export const MESSAGES: Record<string, MessageEntry> = {
     'zh-TW': '還沒有奶龍',
   },
   'playground.empty.description': {
-    en: 'Add `category: NAILONG` to a repo file and it will move here, hidden from the Hub.',
-    'zh-CN': '在仓库文件里写上 `category: NAILONG`，它就会被挪到这里，从 Hub 上消失。',
-    'zh-TW': '在倉庫檔案裡寫上 `category: NAILONG`，它就會被挪到這裡，從 Hub 上消失。',
+    en: 'Add the repo id to `PLAYGROUND_PROJECT_IDS` in `web/src/constants/playground.ts` and it will move here, hidden from the Hub.',
+    'zh-CN': '把仓库 id 加进 `web/src/constants/playground.ts` 的 `PLAYGROUND_PROJECT_IDS`，它就会被挪到这里，从 Hub 上消失。',
+    'zh-TW': '把倉庫 id 加進 `web/src/constants/playground.ts` 的 `PLAYGROUND_PROJECT_IDS`，它就會被挪到這裡，從 Hub 上消失。',
   },
   'playground.footer': {
     en: 'You found nailong’s secret hideout. These are the projects it loves.',

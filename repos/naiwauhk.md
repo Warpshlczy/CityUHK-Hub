@@ -8,7 +8,7 @@ repoUrl: "https://github.com/pai233/NaiwaUHK"
 homepageUrl: "https://香港奶蛙大学.com"
 summary: "Nailoong is really cute!"
 tags: ["html"]
-category: "NAILONG"
+category: 其他
 featured: false
 status: active
 ---

@@ -12,7 +12,6 @@ import { Sidebar } from '../components/Sidebar';
 import { TagChips } from '../components/TagChips';
 import {
   filterOutPlayground,
-  isPlaygroundCategory,
   isPlaygroundProject,
 } from '../constants/playground';
 import { REPO_URL } from '../constants/repo';
@@ -52,12 +51,9 @@ export function HomePage() {
   const sort = toSortKey(sortParam);
   const { unlocked } = usePlayground();
 
-  // 奶龙（NAILONG）分类整体从常规展示里抽走：分类页签、侧栏、数据条都不再出现它，
-  // 但 data.categories 里仍保留 —— 仓库数与作者数照常计入总数（需求「隐藏但计数」）
-  const visibleCategories = useMemo(
-    () => (data?.categories ?? []).filter((item) => !isPlaygroundCategory(item.name)),
-    [data],
-  );
+  // 分类目录固定为五类（学习辅助 / 科学研究 / 校园生活 / AI工具 / 其他），
+  // 顺序由构建期 aggregate 决定；彩蛋仓库按 id 隐藏，不再占用分类。
+  const visibleCategories = data?.categories ?? [];
 
   /** 被藏进 Playground 的仓库数：解锁后页签上的计数 */
   const playgroundCount = useMemo(

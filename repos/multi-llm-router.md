@@ -8,7 +8,7 @@ repoUrl: "https://github.com/Quentin040507/multi-llm-router"
 homepageUrl: ''
 summary: "多模型协作的 LLM 智能路由原型：自动路由、圆桌会诊、举手表决，一个入口用多个模型"
 tags: ["llm", "ai", "python", "fastapi", "deepseek", "qwen", "kimi"]
-category: "AI 工具"
+category: "AI工具"
 language: zh-CN
 featured: false
 status: active
