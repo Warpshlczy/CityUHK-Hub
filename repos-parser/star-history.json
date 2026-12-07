@@ -2,23 +2,6 @@
   "version": 1,
   "snapshots": [
     {
-      "date": "2026-11-06",
-      "stars": {
-        "YongzeYang/CSCSE-Certification-Review-CityU-EC-to-CS": 85,
-        "Famalhaut04/canvas-weekly-hub": 18,
-        "inscripoem/cityu-beamer": 31,
-        "null1024-ws/CityU-CS-Guide": 21,
-        "lavine888/CityU-CS-Notes": 43,
-        "mojimoon/CityU-CS": 97,
-        "YongzeYang/CityU-CS5489-Machine-Learning-Algorithms-and-Applications-23fall": 65,
-        "RoyNiu06/QRcode4food": 4,
-        "LENSFORGET/aims-plus-plus": 1,
-        "JikoSchnee/delta-harmonica-macro": 200,
-        "L01nki1/extend-slides": 17,
-        "Warpshlczy/mentors-auto-match": 2
-      }
-    },
-    {
       "date": "2026-11-07",
       "stars": {
         "YongzeYang/CSCSE-Certification-Review-CityU-EC-to-CS": 86,
@@ -652,6 +635,29 @@
         "LENSFORGET/aims-plus-plus": 1,
         "wzhnbsixsixsix/CityU-Dongguan-Beamer-Template": 1,
         "JikoSchnee/delta-harmonica-macro": 225,
+        "L01nki1/extend-slides": 19,
+        "Warpshlczy/mentors-auto-match": 2,
+        "AvalonC/MScBIS": 6,
+        "Quentin040507/multi-llm-router": 1,
+        "pai233/NaiwaUHK": 14,
+        "zhang-yutong123/PaperBridge-PDF-Translate-Preserve-Formula-Layout-OCR-Tables-4Way-Compare-Free-DeepSeek-GLM-Windows": 1,
+        "oneonew-gif/study-coach": 7
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "stars": {
+        "YongzeYang/CSCSE-Certification-Review-CityU-EC-to-CS": 91,
+        "Famalhaut04/canvas-weekly-hub": 19,
+        "inscripoem/cityu-beamer": 31,
+        "null1024-ws/CityU-CS-Guide": 21,
+        "lavine888/CityU-CS-Notes": 53,
+        "mojimoon/CityU-CS": 106,
+        "YongzeYang/CityU-CS5489-Machine-Learning-Algorithms-and-Applications-23fall": 65,
+        "RoyNiu06/QRcode4food": 5,
+        "LENSFORGET/aims-plus-plus": 1,
+        "wzhnbsixsixsix/CityU-Dongguan-Beamer-Template": 1,
+        "JikoSchnee/delta-harmonica-macro": 226,
         "L01nki1/extend-slides": 19,
         "Warpshlczy/mentors-auto-match": 2,
         "AvalonC/MScBIS": 6,
